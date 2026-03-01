@@ -6,7 +6,7 @@ class Route(models.Model):
     path_prefix = models.CharField(
         max_length=255,
         unique=True,
-        help_text="URL path prefix that triggers this route (e.g., /users)",
+        help_text="URL path prefix that triggers this route (e.g. /users)",
     )
 
     target_url = models.URLField(
